@@ -1,7 +1,7 @@
 # PRISM GARDEN — Bend the Dawn
 [![make.fun · best-maze-game-20261212-1200](https://make.fun/badge/best-maze-game-20261212-1200.svg)](https://make.fun/bounty/best-maze-game-20261212-1200?utm_source=github&utm_medium=readme&utm_campaign=best-maze-game-20261212-1200)
 [![rank](https://make.fun/badge/best-maze-game-20261212-1200/shelbyxxx1/best-maze-game-20261212-1200-entry/rank.svg)](https://make.fun/bounty/best-maze-game-20261212-1200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-maze-game-20261212-1200)
-[![reward](https://makefun/badge/best-maze-game-20261212-1200/shelbyxxx1/best-maze-game-20261212-1200-entry/reward.svg)](https://make.fun/bounty/best-maze-game-20261212-1200?utm_source=github&utm_medium=readme&utm_campaign=best-maze-game-20261212-1200)
+[![reward](https://make.fun/badge/best-maze-game-20261212-1200/shelbyxxx1/best-maze-game-20261212-1200-entry/reward.svg)](https://make.fun/bounty/best-maze-game-20261212-1200?utm_source=github&utm_medium=readme&utm_campaign=best-maze-game-20261212-1200)
 
 A little glass fox restores dawn to five sunlit hedge mazes: gather three Sun Shards, turn the garden mirrors, and bend a rainbow into the Dawn Gate. Explore an unfolding map, trade time for a compass hint, and choose between thorny detours, a brass-key shortcut, and patrolling Shades. Everything is drawn and synthesized locally, with no assets, dependencies, or network requests.
 
